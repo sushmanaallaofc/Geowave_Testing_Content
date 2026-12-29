@@ -1,0 +1,123 @@
+{
+  "id": "demo1-quiz-q05",
+  "code": "DEMO1-Q05",
+  "questions": [
+    {
+      "topic": "DEMO1-T13",
+      "type": "multiple_choice",
+      "text": "Placeholder question 1 for quiz 5",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "why": "Placeholder explanation for question 1."
+    },
+    {
+      "topic": "DEMO1-T14",
+      "type": "multiple_choice",
+      "text": "Placeholder question 2 for quiz 5",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 1,
+      "why": "Placeholder explanation for question 2."
+    },
+    {
+      "topic": "DEMO1-T15",
+      "type": "multiple_choice",
+      "text": "Placeholder question 3 for quiz 5",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 2,
+      "why": "Placeholder explanation for question 3."
+    },
+    {
+      "topic": "DEMO1-T13",
+      "type": "multiple_choice",
+      "text": "Placeholder question 4 for quiz 5",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 3,
+      "why": "Placeholder explanation for question 4."
+    },
+    {
+      "topic": "DEMO1-T14",
+      "type": "multiple_choice",
+      "text": "Placeholder question 5 for quiz 5",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "why": "Placeholder explanation for question 5."
+    },
+    {
+      "topic": "DEMO1-T15",
+      "type": "multiple_choice",
+      "text": "Placeholder question 6 for quiz 5",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 1,
+      "why": "Placeholder explanation for question 6."
+    },
+    {
+      "topic": "DEMO1-T13",
+      "type": "multiple_choice",
+      "text": "Placeholder question 7 for quiz 5",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 2,
+      "why": "Placeholder explanation for question 7."
+    },
+    {
+      "topic": "DEMO1-T14",
+      "type": "multiple_choice",
+      "text": "Placeholder question 8 for quiz 5",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 3,
+      "why": "Placeholder explanation for question 8."
+    },
+    {
+      "topic": "DEMO1-T15",
+      "type": "multiple_choice",
+      "text": "Placeholder question 9 for quiz 5",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": 0,
+      "why": "Placeholder explanation for question 9."
+    }
+  ]
+}

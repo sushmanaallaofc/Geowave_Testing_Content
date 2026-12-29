@@ -1,0 +1,11 @@
+{
+  "id": "demo1-lab-l08",
+  "code": "DEMO1-L08",
+  "title": "Lab 8",
+  "minutes": 60,
+  "studyAreas": [
+    "Sample area 1",
+    "Sample area 2"
+  ],
+  "questions": []
+}

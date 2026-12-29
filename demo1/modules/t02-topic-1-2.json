@@ -1,0 +1,17 @@
+{
+  "id": "demo-topic-t02",
+  "title": "Topic 1.2",
+  "minutes": 5,
+  "pages": [
+    {
+      "pill": "Overview",
+      "h1": "Topic 1.2",
+      "narration": "Placeholder narration text for Topic 1.2. This is sample content for testing the import flow only."
+    },
+    {
+      "pill": "Detail",
+      "h1": "Topic 1.2 - detail",
+      "narration": "Second placeholder page for Topic 1.2."
+    }
+  ]
+}

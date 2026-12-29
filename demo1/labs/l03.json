@@ -1,0 +1,21 @@
+{
+  "id": "demo1-lab-l03",
+  "code": "DEMO1-L03",
+  "title": "Lab 3",
+  "minutes": 60,
+  "studyAreas": [
+    "Sample area 1",
+    "Sample area 2"
+  ],
+  "questions": [
+    {
+      "text": "Placeholder question 3.1 for lab 3"
+    },
+    {
+      "text": "Placeholder question 3.2 for lab 3"
+    },
+    {
+      "text": "Placeholder question 3.3 for lab 3"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "demo1-lab-l02",
+  "code": "DEMO1-L02",
+  "title": "Lab 2",
+  "minutes": 60,
+  "studyAreas": [
+    "Sample area 1",
+    "Sample area 2"
+  ],
+  "questions": [
+    {
+      "text": "Placeholder question 2.1 for lab 2"
+    },
+    {
+      "text": "Placeholder question 2.2 for lab 2"
+    },
+    {
+      "text": "Placeholder question 2.3 for lab 2"
+    }
+  ]
+}
