@@ -1,0 +1,33 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sample area 1",
+        "note": "Placeholder dataset point for testing the import flow only."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.35,
+          39.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sample area 2",
+        "note": "Placeholder dataset point for testing the import flow only."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.0,
+          38.0
+        ]
+      }
+    }
+  ]
+}
