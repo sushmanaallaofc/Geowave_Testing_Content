@@ -20,3 +20,20 @@ Assessment: Labs 40% · Quizzes 20% · Final project 30% · Checks 10%.
 
 Readings are in `Readings/`. Quizzes are in `Quizzes/` (plain question lists - this
 format has no interactive quiz support).
+
+## File formats (added 31 Dec 2026, for testing the PPTX fix)
+
+To exercise every file type the auto-import reads (or deliberately doesn't), on top of the
+existing `.md` files:
+
+- `Lecture-Intro.pptx` (root) - a dummy PowerPoint, same place as `README.md`/`grading.md`.
+- `Readings/m11-module-11.pptx` - a PowerPoint version of the same placeholder style as
+  `Readings/m01-module-1.md`, for a direct side-by-side with a Markdown reading.
+- `Week1-SectionA-B/t31-topic-11-1.pptx` - a PowerPoint with a table and two slides, in a
+  normal topic folder, alongside the `.md` topics already there.
+- `Readings/m12-module-12.html` - **deliberately not read by this importer.** Studio's
+  GitHub auto-import only reads `.md` and (as of 31 Dec 2026) `.pptx` here; `.html` files are
+  only picked up by Studio's other GitHub import screen (browse and pick files one at a time).
+  This file is a negative test: it should not show up in the auto-import's item list.
+
+All of it is still placeholder/dummy text, not a real course.
